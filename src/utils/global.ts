@@ -1,7 +1,7 @@
 export class URLs {
     private static readonly Domain = "club-now-web.vercel.app"
 
-    private static readonly Frontend = `http://${this.Domain}`
+    private static readonly Frontend = `https://${this.Domain}`
 
     private static readonly Backend = {
         production: "https://hlhlj37xgbef6e5stpktztrrai0cuglz.lambda-url.eu-central-1.on.aws",
