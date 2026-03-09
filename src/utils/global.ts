@@ -1,5 +1,5 @@
-export class URLs{
-    private static readonly Domain = "localhost:3000"
+export class URLs {
+    private static readonly Domain = "club-now-web.vercel.app"
 
     private static readonly Frontend = `http://${this.Domain}`
 
