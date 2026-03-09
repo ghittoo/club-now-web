@@ -1,0 +1,5 @@
+.wrapper{
+    box-sizing: border-box;
+    display: grid;
+    gap: 12px;
+}

@@ -1,0 +1,16 @@
+.emphasis{
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+.row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* --- stratagemma usato per cambiare il colore e lo spessore della scritta --- */
+.row > :nth-child(1) > p {
+    color: var(--secondary-text);
+    font-weight: 400;
+}
+/* ----------------- */

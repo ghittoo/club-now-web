@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aah/1.jpg",
+    "clubName": "Velvet Room",
+    "city": "Bologna",
+    "country": "Italy",
+    "rating": 4.4,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 15,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Entry with one house drink or beer included. Access to the velvet-decorated main hall and bar lounge. Casual dress code — student-friendly."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 28,
+            "womenDiscountPrice": 22,
+            "minParticipants": 5,
+            "maxParticipants": 18,
+            "additionalInfo": "Reserved booth with plush velvet seating and one drink per person. Bottle service at affordable prices with a curated cocktail menu. Perfect for student groups and pre-exam celebrations."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 45,
+            "womenDiscountPrice": 35,
+            "minParticipants": 4,
+            "maxParticipants": 10,
+            "additionalInfo": "Intimate private room draped in burgundy velvet with one premium cocktail per person. Personal waiter, mood lighting, and a custom playlist option. The most stylish private experience in Bologna's university district."
+        }
+    ]
+}

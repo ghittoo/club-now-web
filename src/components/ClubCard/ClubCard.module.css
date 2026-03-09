@@ -1,0 +1,61 @@
+.club_card{
+    display: grid;
+    grid-template-columns: 1fr auto; /*in modo tale da lasciare solo lo spazio giusto per le stelle delle recensioni*/
+    cursor: pointer;
+}
+
+.image{
+    position: relative;
+    aspect-ratio: 1 / 1; /* IMPORTANTISSIMO, è la proprietà che mi permette di dare all'immagine la stessa altezza della larghezza del contenitore in cui è in modo da mantenere la forma quadrata */
+    grid-column: span 2;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+} 
+
+.image > img{
+    object-fit: cover;
+}
+
+.club_card p{
+    height: 20px;
+}
+
+.description { /*usato far si che si vedano i puntini di sospensione se il testo sfora*/
+    display: grid;
+    min-width: 0;
+    gap: 5px;
+}
+
+.description p{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+p.name {
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.rating p{
+    grid-column: span 1;
+    margin-top: 14px;
+    text-align: right;
+}
+
+.city, 
+.street,
+.from{
+    color: var(--secondary-text);
+}
+
+.from {
+    margin-bottom: 5px;
+}
+
+.from span{
+    font-weight: bold;
+    color: var(--primary-text);
+}

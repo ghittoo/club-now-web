@@ -1,0 +1,25 @@
+.element{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    height: 48px;
+    width: 100%;
+    padding: 0px 12px;
+    color: var(--secondary-text);
+    font-size: 15px;
+    background-color: rgb(42 42 42 / 1);
+}
+
+.element > p.label {
+    justify-self: baseline;
+    color: var(--secondary-text);
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.element > p.date {
+    justify-self: end;
+    color: #FAFAFC;
+    font-size: 15px;
+    font-weight: 600;
+}

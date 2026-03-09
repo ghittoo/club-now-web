@@ -1,0 +1,37 @@
+.image{
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+
+    /* utilizzato per evitare i flicker quando si scrive nei form */
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    -webkit-transform: translate3d(0, 0, 0);
+    -moz-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--background-image); /* immagine che viene sfocata come sfondo */
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px); /*Sfoca lo sfondo*/
+    overflow: hidden;
+    z-index: 0; /*Mette lo sfondo dietro*/
+
+    /* utilizzato per evitare i flicker quando si scrive nei form */
+    will-change: filter, transform; 
+}
+
+.image > img{
+    object-fit: contain;
+    z-index: 1; /* Assicura che l'immagine sia sopra lo sfondo */
+}

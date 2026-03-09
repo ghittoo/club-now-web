@@ -1,0 +1,10 @@
+button.tayloredButton{
+    color: black;
+    background-color: white;
+    margin-top: 12px;
+}
+
+button.tayloredButton:disabled{
+    background-color: rgb(105, 105, 110);
+    cursor: not-allowed;
+}

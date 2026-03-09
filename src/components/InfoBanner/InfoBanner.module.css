@@ -1,0 +1,50 @@
+.wrapper{
+    position: fixed;
+    top: 0px;
+    left: 50%;
+    transform: translateX(-50%); /* Permette di tenerlo al centro */
+
+    display: grid;
+    justify-items: center;
+    width: 450px;
+    padding: 24px;
+
+    z-index: 10;
+}
+
+.infoBanner{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    width: 100%;
+    height: fit-content;
+    min-height: 48px;
+    padding: 10px 12px;
+    color: white;
+    font-weight: bold;
+    background-color: var(--warning);
+    border-radius: 16px;
+}
+
+.infoBanner > img{
+    height: 16px;
+    width: 16px;
+    align-self: center;
+    justify-self: right;
+    cursor: pointer;
+}
+
+.infoBanner > p{
+    word-break: break-word;
+    font-weight: 500;
+    font-size: 15px;
+    margin: 0px;
+    align-self: center;
+}
+
+@media screen and (max-width: 960px){
+    .wrapper{
+        width: 100%;
+        padding: 24px 12px;
+    }
+}

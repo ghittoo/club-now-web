@@ -1,0 +1,27 @@
+{
+    "image": "/Mock/Club/aac/1.jpg",
+    "clubName": "Elipse",
+    "city": "Geneve",
+    "country": "Italy",
+    "rating": 4.1,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 10,
+            "womenDiscountPrice": null,
+            "minParticipants": 1,
+            "maxParticipants": 8,
+            "additionalInfo": "Basic entry ticket with access to the main room. Drinks available for purchase at the bar. No dress code required — come as you are."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 20,
+            "womenDiscountPrice": null,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "Reserved table for your group with one soft drink or beer per person included. Great for a relaxed night out with friends. Located near the bar with easy access to the dancefloor."
+        }
+    ]
+}

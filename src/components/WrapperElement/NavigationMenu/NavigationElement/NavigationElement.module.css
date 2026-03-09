@@ -1,0 +1,15 @@
+.element{
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 8px;
+    height: 48px;
+    padding: 0px 12px;
+    background-color: rgb(42 42 42 / 1);
+}
+
+.text {
+    color: #FAFAFC;
+    font-size: 15px;
+    font-weight: 500;
+}

@@ -1,0 +1,35 @@
+{
+    "poster": "/Mock/Event/6/6.jpg",
+    "name": "Glow Party",
+    "description": "Get ready to shine like never before! 💫 The Glow Party turns Blue Riviera into a luminous paradise of blacklights, glowing accessories, and radiant energy. Pick up your free glow sticks at the door, hit the UV-lit dancefloor, and watch the entire room come alive in a symphony of light. From electrifying drops to smooth grooves, the music never stops and neither does the glow. Light Up the Night — Glow Hard!",
+    "date": "2026-03-09",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencyCode": "EUR",
+            "pricePerPerson": 42,
+            "womenDiscountPrice": 28,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "Start glowing from the moment you walk in! Includes standard entry + 1 free glow cocktail + a glow accessory pack. Ideal for solo guests or couples looking for a fun, vibrant, and totally immersive night out. No extras needed — everything you need to shine is included."
+        },
+        {
+            "accessType": "Table",
+            "currencyCode": "EUR",
+            "pricePerPerson": 62,
+            "womenDiscountPrice": 40,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Make your group the brightest in the room! Includes standard entry + 1 free glow cocktail + glow accessory pack per person. Your reserved table comes with UV table lights, bottle service on demand, and a dedicated area to recharge between dancefloor sessions. The ultimate glow HQ for big crews and birthday squads."
+        },
+        {
+            "accessType": "Privè",
+            "currencyCode": "EUR",
+            "pricePerPerson": 82,
+            "womenDiscountPrice": 50,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "The ultimate glowing VIP sanctuary! Includes standard entry + 1 free glow cocktail + premium glow accessory pack per person. Your private area is equipped with custom UV installations, a personal waiter, and panoramic views of the illuminated dancefloor. For those who want to glow in luxury and exclusivity."
+        }
+    ]
+}

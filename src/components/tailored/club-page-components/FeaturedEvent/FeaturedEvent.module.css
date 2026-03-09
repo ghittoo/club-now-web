@@ -1,0 +1,15 @@
+.eventBanner{
+    display: grid;
+    height: 100%;
+    max-height: 350px;
+}
+
+.eventBanner > :nth-child(2){
+    min-width: 0; /* usato far si che si vedano i puntini di sospensione se il testo sfora */
+}
+
+.eventBanner > :nth-child(2) > h2{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}

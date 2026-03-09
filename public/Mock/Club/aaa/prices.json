@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aaa/1.jpg",
+    "clubName": "Neon Vortex",
+    "city": "Milan",
+    "country": "Italy",
+    "rating": 4.8,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 25,
+            "womenDiscountPrice": 20,
+            "minParticipants": 1,
+            "maxParticipants": 12,
+            "additionalInfo": "Standard entry with one drink included. Access to the main dancefloor and all public areas. Glow accessories provided at the door."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 45,
+            "womenDiscountPrice": 35,
+            "minParticipants": 6,
+            "maxParticipants": 20,
+            "additionalInfo": "Reserved table in the main area with one drink per person included. Bottle service available on request. LED table lighting and dedicated waiter for the group."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 70,
+            "womenDiscountPrice": 50,
+            "minParticipants": 4,
+            "maxParticipants": 12,
+            "additionalInfo": "Exclusive VIP booth overlooking the dancefloor with one premium drink per person. Personal waiter, private sound zone and neon-themed ambient lighting. Ideal for birthdays and celebrations."
+        }
+    ]
+}

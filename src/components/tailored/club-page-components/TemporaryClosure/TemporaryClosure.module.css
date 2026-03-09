@@ -1,0 +1,8 @@
+.whiteText{
+    color: var(--primary-text);
+}
+
+.emphasis{
+    font-weight: bold;
+    color: var(--primary-text);
+}

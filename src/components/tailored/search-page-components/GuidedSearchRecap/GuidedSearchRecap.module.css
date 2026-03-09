@@ -1,0 +1,10 @@
+.emphasis{
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+.attributions{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}

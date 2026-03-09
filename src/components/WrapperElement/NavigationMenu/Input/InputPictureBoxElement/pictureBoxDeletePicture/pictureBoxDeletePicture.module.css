@@ -1,0 +1,31 @@
+/* bottone con icona */
+.circular_button{
+    all: unset; /* Rimuove tutti gli stili di default dei browser sul bottone */
+
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    display: grid;
+    height: 44px;
+    width: fit-content;
+    border-radius: 50px;
+    background-color: var(--red);
+    cursor: pointer;
+    z-index: 5;
+}
+
+.circular_button > img{
+    align-self: center;
+    justify-self: center;
+    width: 24px;
+    height: 24px;
+    margin: 10px;
+}
+
+.circular_button > div{
+    align-self: center;
+    justify-self: center;
+    width: 20px;
+    height: 20px;
+    margin: 12px;
+}

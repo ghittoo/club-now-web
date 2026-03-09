@@ -1,0 +1,35 @@
+{
+    "poster": "/Mock/Event/2/2.jpg",
+    "name": "White Night",
+    "description": "Step into a world of pure elegance and ethereal beauty! ✨ The White Night transforms the club into a breathtaking winter wonderland of shimmering white lights, flowing fabrics, and crystal-clear cocktails. Dress in your finest whites and dance beneath a canopy of sparkling stars. This is where sophistication meets the dancefloor — an unforgettable night of style, music and magic. Embrace the White — Own the Night!",
+    "date": "2026-03-09",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencyCode": "EUR",
+            "pricePerPerson": 45,
+            "womenDiscountPrice": 30,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "Enjoy seamless entry into the most elegant night of the year! Includes standard entry + 1 complimentary white cocktail. Perfect for solo guests or couples who want to immerse themselves in the magic without any fuss. Just arrive, sip your cocktail, and let the white vibes carry you through the night."
+        },
+        {
+            "accessType": "Table",
+            "currencyCode": "EUR",
+            "pricePerPerson": 65,
+            "womenDiscountPrice": 40,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Secure your own elegant reserved table and make it a night to remember! Includes standard entry + 1 complimentary white cocktail per person. Your group will have a premium reserved table with bottle service available, perfect for celebrations, group outings, or simply enjoying the night in style. Best seats, best vibes, zero worries."
+        },
+        {
+            "accessType": "Privè",
+            "currencyCode": "EUR",
+            "pricePerPerson": 85,
+            "womenDiscountPrice": 50,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "Indulge in the ultimate VIP white-glove experience! Includes standard entry + 1 complimentary white cocktail per person. Relax in a luxurious private lounge with personal waiter service, ambient white lighting, and an unmatched view of the main stage. Perfect for intimate groups seeking exclusivity and refined comfort."
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "searchPage": {
+        "page": {
+            "titleCity": "Discoteche a {place}",
+            "titleCountry": "Discoteche in {place}",
+            "description": null
+        },
+        "summary": {
+            "content": "Risultati per:"
+        },
+        "guidedSearchRecap": {
+            "content": "Discoteche a <emphasis>{place}</emphasis>",
+            "attributions": {
+                "title": "Attribuzioni"
+            }
+        },
+        "noResults": {
+            "title": "La ricerca non ha prodotto risultati",
+            "button": "Esegui una nuova ricerca"
+        }
+    }
+}

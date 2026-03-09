@@ -1,0 +1,237 @@
+{
+	"type": 0,
+	"club": {
+		"clubId": "aad",
+		"name": "Pool Rome",
+		"images": [
+			"/Mock/Club/aad/1.jpg",
+			"/Mock/Club/aad/2.jpg",
+			"/Mock/Club/aad/3.jpg",
+			"/Mock/Club/aad/4.jpg",
+			"/Mock/Club/aad/5.jpg",
+			"/Mock/Club/aad/6.jpg"
+		],
+		"address": {
+			"country": "Italy",
+			"countryIsoCode": "IT",
+			"city": "Rome",
+			"area": "Trastevere",
+			"street": "Via della Luce",
+			"streetNumber": "45"
+		},
+		"prices": [
+			{
+				"accessType": "Regular entry",
+				"currencySymbol": "€",
+				"pricePerPerson": 20,
+				"womenDiscountPrice": 15,
+				"minParticipants": 1,
+				"maxParticipants": 10,
+				"additionalInfo": "Standard entry with one drink included. Access to the pool area and indoor dancefloor. Towels available at an extra charge."
+			},
+			{
+				"accessType": "Table",
+				"currencySymbol": "€",
+				"pricePerPerson": 35,
+				"womenDiscountPrice": 25,
+				"minParticipants": 6,
+				"maxParticipants": 20,
+				"additionalInfo": "Poolside reserved table with one cocktail per person. Bottle service available. Sunbeds and umbrellas included for early arrivals. Perfect for summer nights in Trastevere."
+			},
+			{
+				"accessType": "Privè",
+				"currencySymbol": "€",
+				"pricePerPerson": 55,
+				"womenDiscountPrice": 40,
+				"minParticipants": 4,
+				"maxParticipants": 12,
+				"additionalInfo": "Private cabana with pool view and one premium cocktail per person. Dedicated waiter, exclusive seating area, and a complimentary fruit platter. The best spot to enjoy the Roman summer nightlife."
+			}
+		],
+		"maps": {
+			"latitude": 41.88892,
+			"longitude": 12.46637,
+			"appleMapsUrl": "http://maps.apple.com/?ll=41.88892,12.46637",
+			"googleMapsUrl": "https://maps.google.com/?q=41.88892,12.46637"
+		},
+		"featuredEvent": {
+			"eventId": "1",
+			"name": "Yellow Party",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/1/1.jpg"
+		},
+		"openings": {
+			"hours": [
+				{
+					"day": "HZqbYtHyyhB77052MNrT",
+					"opening": null,
+					"closure": null
+				},
+				{
+					"day": "DUSx7VTSpFZocTAwbZwI",
+					"opening": null,
+					"closure": null
+				},
+				{
+					"day": "Z4UBRR3zMQWg1DBUDqTQ",
+					"opening": "21:30",
+					"closure": "01:00"
+				},
+				{
+					"day": "rIWTJcKSq8w2FmmGuvQ0",
+					"opening": "22:00",
+					"closure": "02:30"
+				},
+				{
+					"day": "objQQRL22N0RNgjjL3Nc",
+					"opening": "22:00",
+					"closure": "03:00"
+				},
+				{
+					"day": "1x68SdcvwBEOmQNHObRy",
+					"opening": "22:30",
+					"closure": "03:30"
+				},
+				{
+					"day": "0sFHBda5mFdTVoyOVjkI",
+					"opening": "20:30",
+					"closure": "01:00"
+				}
+			],
+			"season": {
+				"seasonId": 2,
+				"opening": "",
+				"closure": ""
+			},
+			"temporaryClosure": null,
+			"serverDate": "2026-03-07T12:00:00.000Z"
+		},
+		"musicGenres": [
+			"Pop",
+			"Hip-Hop"
+		],
+		"dressCode": "Casual",
+		"services": [
+			{
+				"id": "n56F6ayoHc8YcYiXjaHq",
+				"name": "Parcheggio",
+				"icon": "/Assets/Icons/Services/n56F6ayoHc8YcYiXjaHq.svg"
+			},
+			{
+				"id": "WJVynf1Kf7A3h4Ccw83v",
+				"name": "Guardaroba",
+				"icon": "/Assets/Icons/Services/WJVynf1Kf7A3h4Ccw83v.svg"
+			},
+			{
+				"id": "WL83dSZM994PUwHBggbd",
+				"name": "Cocktail bar",
+				"icon": "/Assets/Icons/Services/WL83dSZM994PUwHBggbd.svg"
+			},
+			{
+				"id": "Fw1emn3WsGss3KvmRtEO",
+				"name": "Narghilè",
+				"icon": "/Assets/Icons/Services/Fw1emn3WsGss3KvmRtEO.svg"
+			},
+			{
+				"id": "VCeIzEb8Q1xYkePxsw9P",
+				"name": "Sala fumatori",
+				"icon": "/Assets/Icons/Services/VCeIzEb8Q1xYkePxsw9P.svg"
+			},
+			{
+				"id": "HypF3qQPhQjJIf7muk7q",
+				"name": "Prive",
+				"icon": "/Assets/Icons/Services/HypF3qQPhQjJIf7muk7q.svg"
+			},
+			{
+				"id": "TH8Aj3A8yPIN0loTSZHh",
+				"name": "Lounge",
+				"icon": "/Assets/Icons/Services/TH8Aj3A8yPIN0loTSZHh.svg"
+			},
+			{
+				"id": "bjj4PG5Qy37DnBJiQyTs",
+				"name": "Tavoli",
+				"icon": "/Assets/Icons/Services/bjj4PG5Qy37DnBJiQyTs.svg"
+			},
+			{
+				"id": "t1zSYHuL1YW5vJX2rKM7",
+				"name": "DJ set",
+				"icon": "/Assets/Icons/Services/t1zSYHuL1YW5vJX2rKM7.svg"
+			},
+			{
+				"id": "5F8gIqToEcdZRTtsUf4G",
+				"name": "Ristorazione",
+				"icon": "/Assets/Icons/Services/5F8gIqToEcdZRTtsUf4G.svg"
+			},
+			{
+				"id": "XlrNdY6uGmhMQAIvPCOv",
+				"name": "Foto/Video",
+				"icon": "/Assets/Icons/Services/XlrNdY6uGmhMQAIvPCOv.svg"
+			},
+			{
+				"id": "pCyODTZxPr9mnV8vyrFd",
+				"name": "Wi-Fi",
+				"icon": "/Assets/Icons/Services/pCyODTZxPr9mnV8vyrFd.svg"
+			},
+			{
+				"id": "ttSMwCUexZJudqYNjiVg",
+				"name": "Transfer",
+				"icon": "/Assets/Icons/Services/ttSMwCUexZJudqYNjiVg.svg"
+			}
+		],
+		"description": "Pool Rome is a Trastevere nightlife venue focused on commercial sounds and social table experiences.",
+		"ratings": {
+			"averageRating": 4.3,
+			"totalRatings": [
+				4,
+				5,
+				10,
+				35,
+				66
+			]
+		},
+		"reviews": [
+			{
+				"reviewId": "aaa-r1",
+				"image": "/Mock/Reviewers/1.jpg",
+				"name": "Sophia Walker",
+				"rating": 5,
+				"review": "The sound quality was excellent and the lighting design changed perfectly throughout the night. We got in quickly, table service was smooth, and cocktails were better than expected for a busy Saturday.",
+				"date": "2026-02-18T22:15:00.000Z"
+			},
+			{
+				"reviewId": "aaa-r2",
+				"image": "/Mock/Reviewers/2.jpg",
+				"name": "Liam Brooks",
+				"rating": 4,
+				"review": "Great atmosphere, especially after the first DJ set.",
+				"date": "2026-01-30T21:40:00.000Z"
+			},
+			{
+				"reviewId": "aaa-r3",
+				"image": "/Mock/Reviewers/3.jpg",
+				"name": "Ethan Parker",
+				"rating": 4,
+				"review": "Good organization overall. Security handled the entrance line well, and even when the club got full, the bar service stayed fast and friendly.",
+				"date": "2026-02-05T22:05:00.000Z"
+			},
+			{
+				"reviewId": "aaa-r4",
+				"image": "/Mock/Reviewers/4.jpg",
+				"name": "Chloe Morgan",
+				"rating": 5,
+				"review": "Loved the vibe.",
+				"date": "2026-01-12T23:20:00.000Z"
+			}
+		],
+		"userReview": {
+			"reviewId": "aaa-ur1",
+			"image": null,
+			"name": "You",
+			"rating": 5,
+			"review": "Pool Rome surprised me with how well organized the table service was. The Latin music kept everyone dancing and the staff was super friendly. One of my favorite nights out in Trastevere.",
+			"date": "2026-02-28T22:00:00.000Z"
+		},
+		"hasMoreReviewsToLoad": true,
+		"isFavorite": false
+	}
+}

@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aai/1.jpg",
+    "clubName": "Sky High Bar",
+    "city": "Venice",
+    "country": "Italy",
+    "rating": 4.8,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 50,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Premium rooftop entry with one Venetian Spritz included. Access to the panoramic sky terrace with views over the Grand Canal. Elegant dress code strictly enforced."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 85,
+            "womenDiscountPrice": 60,
+            "minParticipants": 4,
+            "maxParticipants": 16,
+            "additionalInfo": "Reserved sky-level table with one premium cocktail per person. Bottle service with Italian sparkling wine options. Breathtaking 360° views of Venice's rooftops and the lagoon at sunset."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 130,
+            "womenDiscountPrice": 90,
+            "minParticipants": 4,
+            "maxParticipants": 10,
+            "additionalInfo": "The pinnacle of Venetian nightlife — an exclusive glass-enclosed sky lounge. One premium cocktail per person, personal concierge, and a complimentary Bellini tower on arrival. Private elevator access and unmatched views of the lagoon under the stars."
+        }
+    ]
+}

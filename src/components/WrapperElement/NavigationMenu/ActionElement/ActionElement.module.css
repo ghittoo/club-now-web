@@ -1,0 +1,17 @@
+.element{
+    all: unset;
+
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 8px;
+    height: 48px;
+    width: 100%;
+    padding: 0px 12px;
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+
+    color: #FAFAFC;
+    font-size: 15px;
+    font-weight: 500;
+}

@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aag/1.jpg",
+    "clubName": "Oasis Club",
+    "city": "Florence",
+    "country": "Italy",
+    "rating": 4.7,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 35,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Entry with one Tuscan-inspired cocktail included. Access to the garden courtyard and indoor dancefloor. Smart casual or elegant dress code."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 55,
+            "womenDiscountPrice": 40,
+            "minParticipants": 6,
+            "maxParticipants": 20,
+            "additionalInfo": "Reserved garden table surrounded by lush greenery with one cocktail per person. Bottle service featuring Chianti and local wines. Live saxophone sessions on Friday nights."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 80,
+            "womenDiscountPrice": 55,
+            "minParticipants": 4,
+            "maxParticipants": 12,
+            "additionalInfo": "Private oasis pavilion with tropical plants and ambient lighting. One premium cocktail per person, personal waiter, and a welcome fruit and cheese selection. The most enchanting private experience in the heart of Florence."
+        }
+    ]
+}

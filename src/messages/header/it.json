@@ -1,0 +1,29 @@
+{
+    "header": {
+        "search": {
+            "title": "Cerca"
+        },
+        "account": {
+            "title": "Account"
+        },
+        "searchPopup": {
+            "title": "Cerca",
+            "otherFilters": "Mostra altri filtri",
+            "city": {
+                "title": "Città",
+                "placeholder": "Inserisci una città"
+            },
+            "country": {
+                "placeholder": "Inserisci un paese"
+            },
+            "clubName": {
+                "placeholder": "Inserisci il nome del club"
+            },
+            "date": {
+                "title": "Data",
+                "placeholder": "Data"
+            },
+            "button": "Cerca"
+        }
+    }
+}

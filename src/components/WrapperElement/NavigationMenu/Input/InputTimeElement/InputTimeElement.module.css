@@ -1,0 +1,37 @@
+.field{
+    outline: none;
+    box-shadow: none;
+    appearance: none;
+    -webkit-appearance: none;
+    border: none;
+
+    display: grid;
+    width: 100%; 
+    height: 48px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 12px;
+    color: var(--primary-text);
+    background-color: rgb(42 42 42 / 1);
+}
+
+.field:read-only{
+    font-weight: 400;
+    color: var(--secondary-text);
+}
+
+.field::placeholder{
+    color: var(--secondary-text);
+    justify-self: center;
+    align-self: center;
+}
+
+.field.error{
+    border-color: var(--red);
+}
+
+.field::-webkit-calendar-picker-indicator {
+    display: none; /* Nasconde l'icona dell'orologio */
+  }

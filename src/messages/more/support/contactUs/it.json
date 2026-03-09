@@ -1,0 +1,15 @@
+{
+    "contactUs": {
+        "page": {
+            "title": "Contattaci"
+        },
+        "contact": {
+            "title": "Email",
+            "email": "support@club-now.com"
+        },
+        "more": {
+            "title": "Quando contattarci",
+            "content": "Puoi contattarci per qualsiasi problema riscontrato sul sito e nel suo funzionamento; in particolare, se durante l’utilizzo incontri dei bug, questo tipo di segnalazioni per noi è molto prezioso. Nel caso ti imbattessi in un problema di questo tipo, quando ci contatti ricordati di fornire quante più informazioni possibili (anche gli screenshot sono davvero utili) così da permetterci di identificare subito l’origine dell’errore. Invitiamo inoltre gli utenti a contattarci se dovessero notare che le informazioni sui club presenti sul sito sono errate, cambiate o non accurate (ad esempio orari sbagliati, indirizzi errati, foto o informazioni non veritiere, prezzi diversi da quelli effettivi, ecc.). Puoi contattarci anche per qualsiasi altro problema non specificato sopra: risponderemo il prima possibile."
+        }
+    }
+}

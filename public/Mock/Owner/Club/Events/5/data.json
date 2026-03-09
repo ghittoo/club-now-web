@@ -1,0 +1,35 @@
+{
+    "poster": "/Mock/Event/5/5.jpg",
+    "name": "Red Passion",
+    "description": "Ignite your senses in a sea of crimson and desire! ❤️ Red Passion is the most seductive night at Blue Riviera — think deep red lighting, velvet vibes, rose-infused cocktails, and beats that make your heart race. Dress in your boldest reds and let passion take the lead. From sultry deep house to fiery Latin rhythms, every moment is designed to captivate. Feel the Passion — Dance in Red!",
+    "date": "2026-03-09",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencyCode": "EUR",
+            "pricePerPerson": 50,
+            "womenDiscountPrice": 35,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "Step into the passion with ease! Includes standard entry + 1 signature rose cocktail. Perfect for solo guests or couples ready to be swept away by the most romantic and energetic night of the season. No reservations needed — just bring your passion and your dancing shoes."
+        },
+        {
+            "accessType": "Table",
+            "currencyCode": "EUR",
+            "pricePerPerson": 70,
+            "womenDiscountPrice": 45,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Paint the town red from your own reserved table! Includes standard entry + 1 signature rose cocktail per person. Your group gets a premium table adorned with red accents, bottle service available, and a front-row view of the dancefloor. Perfect for birthdays, date nights, or any crew that wants to own the night in style."
+        },
+        {
+            "accessType": "Privè",
+            "currencyCode": "EUR",
+            "pricePerPerson": 90,
+            "womenDiscountPrice": 55,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "The most passionate VIP experience awaits! Includes standard entry + 1 signature rose cocktail per person. Your private suite is draped in red velvet with intimate lighting, a personal sommelier, and the most exclusive view in the house. For those who want luxury, romance, and an unforgettable night wrapped in one."
+        }
+    ]
+}

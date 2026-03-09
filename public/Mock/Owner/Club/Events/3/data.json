@@ -1,0 +1,35 @@
+{
+    "poster": "/Mock/Event/3/3.jpg",
+    "name": "Neon Fever",
+    "description": "Feel the heat of the brightest night of the year! 🔥 Neon Fever takes over the club with blazing UV lights, fluorescent body paint stations, and a dancefloor that glows in every color imaginable. Wear white to maximize the glow effect and let the neon take control! Non-stop beats, electric energy, and a visual spectacle you won't forget. Catch the Fever — Go Neon!",
+    "date": "2026-03-09",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencyCode": "EUR",
+            "pricePerPerson": 40,
+            "womenDiscountPrice": 25,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "Jump straight into the neon madness! Includes standard entry + 1 free UV-glow cocktail. Ideal for anyone who wants to dance the night away surrounded by neon lights and pumping bass. No fuss, no reservations — just pure glowing energy from start to finish."
+        },
+        {
+            "accessType": "Table",
+            "currencyCode": "EUR",
+            "pricePerPerson": 60,
+            "womenDiscountPrice": 38,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Reserve your crew's neon headquarters for the night! Includes standard entry + 1 free UV-glow cocktail per person. Get a dedicated table in the heart of the action with bottle service on demand. The perfect home base for groups who want to party hard and look amazing doing it. UV body paint kits available at the table!"
+        },
+        {
+            "accessType": "Privè",
+            "currencyCode": "EUR",
+            "pricePerPerson": 80,
+            "womenDiscountPrice": 48,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "Experience Neon Fever from the ultimate VIP perspective! Includes standard entry + 1 free UV-glow cocktail per person. Your exclusive private booth features custom neon lighting, dedicated waiter service, and an elevated view of the glowing dancefloor. Intimate, luxurious, and absolutely electric — this is the premium way to glow."
+        }
+    ]
+}

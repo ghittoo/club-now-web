@@ -1,0 +1,19 @@
+.ratingsStats{
+    display: grid;
+    padding: 12px 0px;
+}
+
+.emphasis{
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+.clear{
+    color: transparent;
+}
+
+@media screen and (max-width: 820px){
+    .container > :only-child{
+        grid-template-columns: 1fr;
+    }
+}

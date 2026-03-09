@@ -1,0 +1,38 @@
+{
+    "image": "/Mock/Event/4/4.jpg",
+    "name": "Black Out",
+    "date": "2026-03-09",
+    "clubName": "Blue Riviera",
+    "city": "Monaco",
+    "rating": 4.9,
+    "description": "Dive into total darkness and let the music guide you! 🖤 Black Out is the most mysterious and intense party of the season. The club goes pitch black with only strobes, lasers and the glow of the DJ booth cutting through the darkness. Deep bass, dark techno, and an atmosphere that will send chills down your spine. Dress in all black and surrender to the night. Lights Off — Energy On!",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencySymbol": "€",
+            "pricePerPerson": 55,
+            "womenDiscountPrice": 38,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "Enter the darkness with style! Includes standard entry + 1 signature dark cocktail. Perfect for those who love underground vibes and raw energy. Just walk in, grab your drink, and disappear into the night. The shadows are waiting for you."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 75,
+            "womenDiscountPrice": 48,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Claim your territory in the dark! Includes standard entry + 1 signature dark cocktail per person. Your reserved table comes with exclusive LED accents, bottle service available on demand, and prime positioning near the DJ. Ideal for groups who want to own their corner of the Black Out while staying in the heart of the action."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 95,
+            "womenDiscountPrice": 60,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "The darkest VIP experience you'll ever have! Includes standard entry + 1 signature dark cocktail per person. Your private booth is cloaked in shadow with discreet ambient lighting, personal waiter service, and an exclusive atmosphere that feels like your own secret world. Luxury meets mystery — this is Black Out at its finest."
+        }
+    ]
+}

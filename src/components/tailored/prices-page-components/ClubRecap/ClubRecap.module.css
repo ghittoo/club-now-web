@@ -1,0 +1,10 @@
+.heading{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+
+.emphasis{
+    color: var(--primary-text);
+    font-weight: bold;
+}

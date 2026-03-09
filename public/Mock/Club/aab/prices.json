@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aab/1.jpg",
+    "clubName": "Blue Riviera",
+    "city": "Monaco",
+    "country": "Principality of Monaco",
+    "rating": 4.9,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 50,
+            "womenDiscountPrice": 40,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Premium entry with one signature cocktail included. Full access to the seaside terrace and main dancefloor. Dress code: elegant."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 80,
+            "womenDiscountPrice": 60,
+            "minParticipants": 6,
+            "maxParticipants": 20,
+            "additionalInfo": "Reserved seaside table with one premium cocktail per person. Bottle service with champagne options. Direct view of the Mediterranean and the DJ booth."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 120,
+            "womenDiscountPrice": 85,
+            "minParticipants": 4,
+            "maxParticipants": 15,
+            "additionalInfo": "The ultimate luxury experience on the Riviera. Private enclosed lounge with one premium cocktail per person, personal sommelier, and panoramic sea view. Includes a complimentary bottle of Moët on arrival."
+        }
+    ]
+}

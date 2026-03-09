@@ -1,0 +1,44 @@
+.circular_button_text{
+    all: unset; /* Rimuove tutti gli stili di default dei browser sul bottone */
+
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3px;
+    height: 44px;
+    width: fit-content;
+    background-color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.circular_button_text.change > img{
+    height: 24px;
+    width: 24px;
+    margin: 10px 0px 10px 10px;
+}
+
+.circular_button_text.change > div{
+    display: grid;
+    align-self: center;
+    justify-self: center;
+    height: 20px;
+    width: 20px;
+    margin: 12px 4px 12px 12px;
+}
+
+.circular_button_text.change > p{
+    align-self: center;
+    font-weight: bold;
+    font-size: 14px;
+    color: black;
+    margin: 10px 10px 10px 0px;
+}
+
+/* nascondo il bottone di default per caricare le foto */
+.input{
+    display: none;
+}

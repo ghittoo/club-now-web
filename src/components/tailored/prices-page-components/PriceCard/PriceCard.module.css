@@ -1,0 +1,42 @@
+.card{
+    padding: 12px 0px;
+    background-color: #2A2A2A;
+    color: var(--secondary-text);
+    font-size: 15px;
+}
+
+.card p{
+    padding: 0px 12px;
+}
+
+.card > :nth-child(2),
+.card > :nth-last-child(2)
+{
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.emphasis{
+    color: var(--primary-text);
+    font-weight: bold;
+}
+
+.heading{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+
+.heading > :nth-child(3){
+    grid-column: span 2;
+}
+
+.heading > :nth-child(2),
+.heading > :nth-child(3)
+{
+    justify-self: right;
+}
+
+.marginTop{
+    margin-top: 2px;
+}

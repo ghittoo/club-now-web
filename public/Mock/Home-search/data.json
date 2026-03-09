@@ -1,0 +1,146 @@
+[
+    {
+        "clubId": "aaa",
+        "name": "Neon Vortex",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Milan",
+            "area": "Navigli",
+            "street": "Via Tortona",
+            "streetNumber": "27"
+        },
+        "rating": "4.8",
+        "price": 25,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aaa/1.jpg"
+    },
+    {
+        "clubId": "aab",
+        "name": "Blue Riviera",
+        "address": {
+            "country": "Principality of Monaco",
+            "countryIsoCode": "MC",
+            "city": "Monaco",
+            "area": "Larvotto",
+            "street": "Avenue Princesse Grâce",
+            "streetNumber": "14"
+        },
+        "rating": "4.9",
+        "price": 50,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aab/1.jpg"
+    },
+    {
+        "clubId": "aac",
+        "name": "Elipse",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Geneve",
+            "area": "San Martino",
+            "street": "Via Vernazza",
+            "streetNumber": "14"
+        },
+        "rating": "4.1",
+        "price": 10,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aac/1.jpg"
+    },
+    {
+        "clubId": "aad",
+        "name": "Pool Rome",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Rome",
+            "area": "Trastevere",
+            "street": "Via della Luce",
+            "streetNumber": "45"
+        },
+        "rating": "4.3",
+        "price": 20,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aad/1.jpg"
+    },
+    {
+        "clubId": "aae",
+        "name": "Starlight Lounge",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Naples",
+            "area": "Vomero",
+            "street": "Via Scarlatti",
+            "streetNumber": "100"
+        },
+        "rating": "4.5",
+        "price": 30,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aae/1.jpg"
+    },
+    {
+        "clubId": "aaf",
+        "name": "The Underground",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Turin",
+            "area": "San Salvario",
+            "street": "Via Baretti",
+            "streetNumber": "15"
+        },
+        "rating": "4.6",
+        "price": 20,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aaf/1.jpg"
+    },
+    {
+        "clubId": "aag",
+        "name": "Oasis Club",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Florence",
+            "area": "Santa Croce",
+            "street": "Via de' Benci",
+            "streetNumber": "32"
+        },
+        "rating": "4.7",
+        "price": 35,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aag/1.jpg"
+    },
+    {
+        "clubId": "aah",
+        "name": "Velvet Room",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Bologna",
+            "area": "Centro Storico",
+            "street": "Via Zamboni",
+            "streetNumber": "10"
+        },
+        "rating": "4.4",
+        "price": 15,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aah/1.jpg"
+    },
+    {
+        "clubId": "aai",
+        "name": "Sky High Bar",
+        "address": {
+            "country": "Italy",
+            "countryIsoCode": "IT",
+            "city": "Venice",
+            "area": "San Marco",
+            "street": "Rialto",
+            "streetNumber": "5"
+        },
+        "rating": "4.8",
+        "price": 50,
+        "currencySymbol": "€",
+        "image": "/Mock/Club/aai/1.jpg"
+    }
+]

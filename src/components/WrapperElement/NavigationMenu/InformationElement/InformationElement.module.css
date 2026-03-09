@@ -1,0 +1,11 @@
+.wrapper{
+    background-color: #2a2a2a;
+    padding: 12px 12px;
+}
+
+.wrapper > .content{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4em;
+    color: var(--secondary-text);
+}

@@ -1,0 +1,20 @@
+.ClubHeading{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 0px 12px;
+}
+
+.ClubHeading > h2{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.ClubHeading > p{
+    font-weight: bold;
+    color: var(--secondary-text);
+}

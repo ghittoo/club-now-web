@@ -1,0 +1,20 @@
+.timetable{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+}
+
+.labels{
+    font-size: 14px;
+    color: var(--primary-text);
+    padding: 12px 0px;
+    align-self: center;
+}
+
+.labelDays{
+    padding-left: 12px;
+}
+
+.lebelOpening, 
+.labelClosing{
+    text-align: center;
+}

@@ -1,0 +1,21 @@
+.heading{
+    justify-self: center;
+    display: grid;
+    grid-template-columns: 1fr 8fr 1fr;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.heading > h2{
+    align-self: center;
+    justify-self: center;
+    font-size: 20px;
+    color: var(--primary-text);
+}
+
+@media screen and (max-width: 960px){
+    .heading{
+        margin-top: 0px;
+    }
+}

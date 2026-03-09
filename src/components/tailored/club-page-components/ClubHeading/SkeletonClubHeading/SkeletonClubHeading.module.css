@@ -1,0 +1,34 @@
+.ClubHeading{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 0px 12px;
+}
+
+.name{
+    width: 200px;
+    height: 28.5px;
+    border-radius: 10px;
+}
+
+.averageRating{
+    width: 52px;
+    height: 24px;
+    border-radius: 15px;
+}
+
+/* skeleton animation */
+.skeleton{
+    animation: skeleton-loading 1s linear infinite alternate;
+}
+
+@keyframes skeleton-loading{
+    0% {
+        background-color: hsl(0, 0%, 10%);
+    }
+
+    100% {
+        background-color: hsl(0, 0%, 30%);
+    }
+}

@@ -1,0 +1,42 @@
+.spaceAround{
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    height: calc(100vh - 90px);
+    padding: 0px 24px;
+}
+
+.banner{
+    display: grid;
+    background-color: var(--background-secondary);
+    height: fit-content;
+    width: 500px;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.banner > p{
+    text-align: center;
+    font-size: 14px;
+    color: var(--secondary-text);
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+@media screen and (max-width: 960px){
+    .spaceAround{
+        justify-content: stretch;
+        padding: 0px 40px;
+    }
+
+    .banner{
+        width: 100%;
+        justify-self: center;
+    }
+}
+
+@media screen and (max-width: 690px){
+    .spaceAround{
+        padding: 0px 12px;
+    }
+}

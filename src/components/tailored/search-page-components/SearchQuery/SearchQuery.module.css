@@ -1,0 +1,21 @@
+/* parametri di ricerca */
+.searchInfos{
+    color: var(--secondary-text);
+    text-align: center;
+    padding: 0px 40px;
+    margin: 0px;
+    
+    word-wrap: break-word;
+    word-break: break-all;
+    hyphens: auto;
+}
+
+.searchInfos > span.params{ /* da il font grassetto e il colore bianco ai parametri di ricerca */
+    color: var(--primary-text);
+    font-weight: bold;
+}
+
+.emphasis{
+    color: var(--primary-text);
+    font-weight: bold;
+}

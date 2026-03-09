@@ -1,0 +1,13 @@
+.main{
+    justify-self: center;
+    width: 100%;
+    max-width: var(--max-width);
+    padding: 0px 40px;
+    color: var(--primary-text);
+}
+
+@media screen and (max-width: 820px){
+    .main{
+        padding: 0px;
+    }
+}

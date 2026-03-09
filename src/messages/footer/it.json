@@ -1,0 +1,28 @@
+{
+    "footer": {
+        "consent": {
+            "title": "Consenso",
+            "privacyPreferences": "Preferenze sulla privacy",
+            "NoticeAtCollection": "Avviso sulla raccolta dati"
+        },
+        "support": {
+            "title": "Supporto",
+            "contactUs": "Contattaci",
+            "faqs": "FAQs",
+            "registerClub": "Registra il tuo club"
+        },
+        "legal": {
+            "title": "Legale",
+            "privacyPolicy": "Informativa sulla privacy",
+            "cookiePolicy": "Informativa sui cookie",
+            "termsOfService": "Termini di servizio"
+        },
+        "language": {
+            "title": "Lingua",
+            "changeLanguage": "Cambia lingua"
+        },
+        "rights": {
+            "content": "Tutti i diritti riservati"
+        }
+    }
+}

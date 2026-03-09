@@ -1,0 +1,29 @@
+{
+    "clubPage": {
+        "page": {
+            "title":"{clubName}, discoteca {city}"
+        },
+        "maps": {
+            "title": "Mappe",
+            "button": "Apri nelle mappe"
+        },
+        "review": {
+            "title": "Recensioni",
+            "summary": "{count, plural, =0 {Il club non è ancora stato recensito.} one {Il club ha <emphasis>{nReviews}</emphasis> recensione con una media <emphasis>★ {averageRating}</emphasis>.} other {Il club ha <emphasis>{nReviews}</emphasis> recensioni con una media <emphasis>★ {averageRating}</emphasis>.}}",
+            "moreReviews": "Mostra altre recensioni",
+            "leaveReview": "Lascia una recensione"
+        },
+        "description": {
+            "title": "Descrizione",
+            "button": "Mostra altro"
+        },
+        "claim": {
+            "title": "Rivendica club",
+            "content": "Se possiedi questo club e vuoi rivendicarlo lo puoi fare cliccando il bottone sotto e contattandoci.",
+            "button": "Rivendica club"
+        },
+        "report": {
+            "button": "Riporta inesattezze o violazioni"
+        }
+    }
+}

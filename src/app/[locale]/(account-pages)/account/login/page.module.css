@@ -1,0 +1,7 @@
+.resetPassword{
+    text-decoration: none;
+}
+
+.resetPassword > span{
+    text-decoration: underline;
+}

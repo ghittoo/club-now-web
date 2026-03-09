@@ -1,0 +1,29 @@
+{
+    "clubPage": {
+        "page": {
+            "title":"{clubName}, club {city}"
+        },
+        "maps": {
+            "title": "Maps",
+            "button": "Open in maps"
+        },
+        "review": {
+            "title": "Ratings",
+            "summary": "{count, plural, =0 {The club has not been reviewd yet.} one {The club has <emphasis>{nReviews}</emphasis> review with an average rating of <emphasis>★ {averageRating}</emphasis>.} other {The club has <emphasis>{nReviews}</emphasis> reviews with an average rating of <emphasis>★ {averageRating}</emphasis>.}}",
+            "moreReviews": "Show more reviews",
+            "leaveReview": "Leave a review"
+        },
+        "description": {
+            "title": "Description",
+            "button": "Show more"
+        },
+        "claim": {
+            "title": "Claim this club",
+            "content": "If you own this your club you can claim it by clicking the button below and contacting us.",
+            "button": "Claim club"
+        },
+        "report": {
+            "button": "Report inaccuracies or violations"
+        }
+    }
+}

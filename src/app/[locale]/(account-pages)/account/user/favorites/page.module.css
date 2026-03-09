@@ -1,0 +1,14 @@
+.favorites{
+    display: grid;
+    gap: 15px;
+}
+
+.observer{
+    height: 0px;
+    width: 100%;
+}
+
+.emphasis{
+    font-weight: bold;
+    color: var(--primary-text);
+}

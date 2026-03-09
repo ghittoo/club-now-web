@@ -1,0 +1,19 @@
+.container > h4{
+    color: #B4B4B4;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0px 12px 8px 12px;
+}
+
+.navigation{
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: rgb(42 42 42 / 1);
+}
+
+.description{
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--secondary-text);
+    padding: 8px 12px 0px 12px;
+}

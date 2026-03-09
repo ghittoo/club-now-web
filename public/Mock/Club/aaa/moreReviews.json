@@ -1,0 +1,29 @@
+{
+    "reviews": [
+        {
+            "reviewId": "aaa-r5",
+            "image": "/Mock/Reviewers/5.jpg",
+            "name": "Oliver Bennett",
+            "rating": 5,
+            "review": "Excellent sound system.",
+            "date": "2025-12-21T22:35:00.000Z"
+        },
+        {
+            "reviewId": "aaa-r6",
+            "image": "/Mock/Reviewers/6.jpg",
+            "name": "Emily Carter",
+            "rating": 4,
+            "review": "The venue looks premium and every area is well organized, from entry to cloakroom to tables. We waited very little to get in, staff was polite, and the night flowed well even during peak hours, though drinks were a bit expensive.",
+            "date": "2025-11-30T23:10:00.000Z"
+        },
+        {
+            "reviewId": "aaa-r7",
+            "image": "/Mock/Reviewers/7.jpg",
+            "name": "Daniel Harris",
+            "rating": 5,
+            "review": "Beautiful night, super friendly staff, and a great music selection from opening to close.",
+            "date": "2025-10-19T21:50:00.000Z"
+        }
+    ],
+    "hasMoreReviewsToLoad": false
+}

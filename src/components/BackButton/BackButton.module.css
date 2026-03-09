@@ -1,0 +1,23 @@
+.wrapper{
+    display: grid;
+    align-items: center;
+    justify-items: left;
+}
+
+.link{
+    display: grid;
+    align-items: center;
+    justify-items: left;
+}
+
+.back_button{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 960px){
+    .wrapper{
+        margin-left: 12px;
+    }
+}

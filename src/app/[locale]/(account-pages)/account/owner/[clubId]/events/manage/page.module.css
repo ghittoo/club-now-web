@@ -1,0 +1,9 @@
+.events{
+    display: grid;
+    gap: 15px;
+}
+
+.observer{
+    height: 0px;
+    width: 100%;
+}

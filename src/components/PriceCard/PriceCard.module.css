@@ -1,0 +1,7 @@
+.priceCard{
+    display: grid;
+    gap: 25px;
+    border-radius: 20px;
+    padding: 12px 12px;
+    background-color: black;
+}

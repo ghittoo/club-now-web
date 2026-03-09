@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aae/1.jpg",
+    "clubName": "Starlight Lounge",
+    "city": "Naples",
+    "country": "Italy",
+    "rating": 4.5,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 30,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Entry with one signature Neapolitan cocktail included. Access to both the rooftop terrace and indoor lounge. Smart casual dress code."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 50,
+            "womenDiscountPrice": 35,
+            "minParticipants": 6,
+            "maxParticipants": 18,
+            "additionalInfo": "Reserved table on the panoramic rooftop with one cocktail per person. Views of the Gulf of Naples and Mount Vesuvius. Bottle service with local limoncello options available."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 75,
+            "womenDiscountPrice": 50,
+            "minParticipants": 4,
+            "maxParticipants": 10,
+            "additionalInfo": "Exclusive starlight booth under the open sky with one premium cocktail per person. Private waiter, curated playlist request, and a welcome bottle of Prosecco. The most romantic VIP experience in Naples."
+        }
+    ]
+}

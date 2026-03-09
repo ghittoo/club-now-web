@@ -1,0 +1,35 @@
+{
+    "poster": "/Mock/Event/1/1.jpg",
+    "name": "Yellow Party",
+    "description": "Get ready to light up the night in the brightest shade of yellow! 🌟 An explosion of golden lasers, glowing yellow body paint, citrus cocktails and infectious summer vibes. Dance under a sea of sunshine lights while the DJ drops the hottest beats. This is the party where the sun never sets and the energy never fades! Turn the Night Yellow – Feel the Glow!",
+    "date": "2026-03-09",
+    "prices": [
+        {
+            "accessType": "Base access",
+            "currencyCode": "EUR",
+            "pricePerPerson": 50,
+            "womenDiscountPrice": 35,
+            "minParticipants": 1,
+            "maxParticipants": 1,
+            "additionalInfo": "The perfect way to join the party without complications! Enjoy standard entry + 1 free welcome drink included. Ideal for solo guests or couples who just want to dance and vibe all night long. No minimums, no hassle — just show up, get your drink and let the yellow energy take over."
+        },
+        {
+            "accessType": "Table",
+            "currencyCode": "EUR",
+            "pricePerPerson": 70,
+            "womenDiscountPrice": 45,
+            "minParticipants": 7,
+            "maxParticipants": 25,
+            "additionalInfo": "Book your own reserved table and make the night legendary! Includes standard entry + 1 free welcome drink per person. Your group will have a dedicated table in the main area with bottle service available on request, perfect for birthdays, bachelor parties or big crews. More space, better view of the DJ, and zero stress about finding a spot."
+        },
+        {
+            "accessType": "Privè",
+            "currencyCode": "EUR",
+            "pricePerPerson": 90,
+            "womenDiscountPrice": 55,
+            "minParticipants": 5,
+            "maxParticipants": 15,
+            "additionalInfo": "The ultimate VIP experience — your own private area! Includes standard entry + 1 free welcome drink per person. Enjoy a luxurious private booth with dedicated waiter service, exclusive lighting, and the best view of the dancefloor. Perfect for smaller groups who want privacy, comfort and that extra touch of exclusivity."
+        }
+    ]
+}

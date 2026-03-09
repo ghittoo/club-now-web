@@ -1,0 +1,23 @@
+[
+    {
+        "clubId": "aab",
+        "name": "Blue Riviera",
+        "image": "/Mock/Club/aab/1.jpg",
+        "registrationStep": 5,
+        "isVerified": true
+    },
+    {
+        "clubId": "aad",
+        "name": "Pool Rome",
+        "image": "/Mock/Club/aad/1.jpg",
+        "registrationStep": 5,
+        "isVerified": false
+    },
+    {
+        "clubId": "aag",
+        "name": "Oasis Club",
+        "image": "/Mock/Club/aag/1.jpg",
+        "registrationStep": 4,
+        "isVerified": false
+    }
+]

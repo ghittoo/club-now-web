@@ -1,0 +1,56 @@
+{
+    "clubId": "aab",
+    "name": "Blue Riviera",
+    "countryIsoCode": "MC",
+    "city": "Monaco",
+    "street": "Avenue Princesse Grâce",
+    "streetNumber": "14",
+    "ratings": {
+      "averageRating": 4.9,
+      "totalRatings": [
+            1,
+            1,
+            2,
+            8,
+            188
+        ]
+    },
+    "events": [
+        {
+            "eventId": "1",
+			"name": "Yellow Party",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/1/1.jpg"
+        },
+        {
+            "eventId": "2",
+			"name": "White Night",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/2/2.jpg"
+        },
+        {
+            "eventId": "3",
+			"name": "Neon Fever",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/3/3.jpg"
+        },
+        {
+            "eventId": "4",
+			"name": "Black Out",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/4/4.jpg"
+        },
+        {
+            "eventId": "5",
+			"name": "Red Passion",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/5/5.jpg"
+        },
+        {
+            "eventId": "6",
+			"name": "Glow Party",
+			"date": "2026-03-09",
+			"image": "/Mock/Event/6/6.jpg"
+        }
+    ]
+}

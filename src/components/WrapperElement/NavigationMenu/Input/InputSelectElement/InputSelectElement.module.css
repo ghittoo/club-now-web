@@ -1,0 +1,43 @@
+.field {
+    width: 100%;
+    position: relative;
+    display: inline-block;
+}
+
+.field::after {
+    content: '';
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent;
+    border-top-color: white;
+    display: inline-block;
+    border-radius: 2px;
+    position: absolute;
+    right: 20px;
+    bottom: 17px;
+}
+
+.field > select{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -ms-appearance: none;
+    outline: none;
+
+    all: unset;
+
+    display: grid;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 12px;
+    color: var(--primary-text);
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+}
+
+.field > select.error{
+    color: var(--red);
+}

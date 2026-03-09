@@ -1,0 +1,21 @@
+{
+    "faqs": {
+        "page": {
+            "title": "FAQ"
+        },
+        "questions": {
+            "one": {
+                "title": "Che cos'è Club-now?",
+                "content": "Club-now è un innovativo aggregatore di club che ti permette di trovare i migliori locali vicino a te. Club-now ti fornisce anche tutte le informazioni necessarie, come il prezzo, la posizione esatta, gli orari, gli eventi, ecc."
+            },
+            "two": {
+                "title": "Le informazioni sui club sono aggiornate?",
+                "content": "È responsabilità del proprietario o del gestore del club mantenere aggiornate le informazioni. Se noti che alcuni dettagli sulla pagina di un club non sono più accurati, ti preghiamo di contattarci."
+            },            
+            "three": {
+                "title": "Perché ho bisogno di un account Club-now?",
+                "content": "Con un account Club Now puoi vivere l’esperienza completa della piattaforma, includendo funzioni come aggiungere club ai preferiti, lasciare recensioni per condividere le tue esperienze con gli altri e molto altro."
+            }
+        }
+    }
+}

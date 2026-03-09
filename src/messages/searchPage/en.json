@@ -1,0 +1,22 @@
+{
+    "searchPage": {
+        "page": {
+            "titleCity": "Clubs in {place}",
+            "titleCountry": "Clubs in {place}",
+            "description": null
+        },
+        "summary": { 
+            "content": "Results for:"
+        },
+        "guidedSearchRecap": {
+            "content": "Clubs in <emphasis>{place}</emphasis>",
+            "attributions": {
+                "title": "Attributions"
+            }
+        },
+        "noResults": {
+            "title": "Your search did not produce any results",
+            "button": "Run a new search"
+        }
+    }
+}

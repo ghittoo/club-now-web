@@ -1,0 +1,48 @@
+.element{
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 14px;
+    height: fit-content;
+    padding: 12px;
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+}
+
+.picture{
+    position: relative;
+    object-fit: cover;
+    width: 70px;
+    height: 70px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.picture > img{
+    object-fit: cover;
+}
+
+.text{
+    display: grid;
+    gap: 3px;
+}
+
+.name{
+    color: #FAFAFC;
+    font-size: 16px;
+    font-weight: bold;
+
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.registration{
+    color: var(--warning);
+    font-size: 13px;
+}
+
+.verification{
+    color: var(--blue);
+    font-size: 13px;
+}

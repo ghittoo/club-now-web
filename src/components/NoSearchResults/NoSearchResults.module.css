@@ -1,0 +1,25 @@
+.banner{
+    display: grid;
+    justify-items: center;
+    background-color: var(--background-secondary);
+    height: fit-content;
+    width: 100%;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.banner > p{
+    text-align: center;
+    font-size: 14px;
+    color: var(--secondary-text);
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+/* media query messaggio nessun risultato per la ricerca */
+@media screen and (max-width: 960px){
+    .banner{
+        width: 100%;
+        justify-self: center;
+    }
+}

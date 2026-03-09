@@ -1,0 +1,44 @@
+.field{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    width: 100%;
+    min-height: 48px;
+    padding: 0px 12px;
+    background-color: rgb(42 42 42 / 1);
+}
+
+.field > label{
+    align-self: center;
+    justify-self: left;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--secondary-text);
+}
+
+.group{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+}
+
+.checkbox{
+    all: unset;
+
+    align-self: center;
+    height: 24px;
+    width: 24px;
+    background-image: var(--star-empty-icon);
+    background-size: 24px; 
+    cursor: pointer;
+}
+
+.checkbox:checked{
+    background-image: var(--star-filled-icon); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px; 
+}
+
+.field > label.error{
+    color: var(--red);
+}

@@ -1,0 +1,55 @@
+.review_heading{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 15px;
+    padding: 12px 12px 0px 12px;
+}
+
+.review_heading > .image{
+    align-self: center;
+    justify-self: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 30px;
+}
+
+.review_heading > div{
+    display: grid;
+}
+
+.name{
+    height: 19px;
+    width: 85px;
+    border-radius: 5px;
+}
+
+.summary{
+    height: 16.5px;
+    width: 124px;
+    border-radius: 5px;
+}
+
+.actions{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.button{
+    height: 48px;
+    width: 100%;
+}
+
+/* skeleton animation */
+.skeleton{
+    animation: skeleton-loading 1s linear infinite alternate;
+}
+
+@keyframes skeleton-loading{
+    0% {
+        background-color: hsl(0, 0%, 10%);
+    }
+
+    100% {
+        background-color: hsl(0, 0%, 30%);
+    }
+}

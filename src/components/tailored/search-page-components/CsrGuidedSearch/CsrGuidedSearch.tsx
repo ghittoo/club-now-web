@@ -1,0 +1,100 @@
+"use client"
+
+import style from "./CsrGuidedSearch.module.css"
+import ClubCardData from "@/types/ClubCardData"
+import SearchQueryData from "@/types/SearchQueryData"
+import { requestedClubCardPerFetch, URLs } from "@/utils/global"
+import SkeletonGroupClubCard from "@/components/ClubCard/SkeletonGroupClubCard/SkeletonGroupClubCard"
+import ClubCard from "@/components/ClubCard/ClubCard"
+import { useEffect, useRef, useState } from "react"
+import { useInView } from "react-intersection-observer"
+
+const api_postGetClubs = `${URLs.backend}/api/Club/HomeClubs/Search`
+
+async function postGetClubs(clubs: ClubCardData[], searchQuery: SearchQueryData): Promise<ClubCardData[]> {
+    // const loadedClubs = clubs.map(club => club.clubId)
+
+    try {
+        // const response = await fetch(api_postGetClubs, {
+        //     method: 'POST',
+        //     headers: { 
+        //         'Accept': 'application/json',
+        //         'Content-Type': 'application/json'
+        //     },
+        //     body: JSON.stringify({
+        //         "searchQuery": searchQuery,
+        //         "loadedClubs": loadedClubs
+        //     })
+        // })
+
+        const response = await fetch(`${URLs.frontend}/Mock/Home-search/data.json`, {
+            method: 'GET',
+            headers: { 
+                'Accept': 'application/json',
+            }
+        })
+
+        if (response.status === 204) { // Non ci sono più club da caricare
+            return null
+
+        } else if(response.ok){
+            return await response.json() as ClubCardData[]
+
+        } else {
+            throw new Error(`${response.status}, ${response.statusText}`)
+        }
+
+    } catch (error) {
+        throw error
+    }
+}
+
+interface CsrGuidedSearchParams {
+    searchQuery: SearchQueryData
+    loadedClubs: ClubCardData[]
+}
+
+export default function CsrGuidedSearch({searchQuery, loadedClubs}: CsrGuidedSearchParams) {
+    const [clubs, setClubs] = useState<ClubCardData[]>([...loadedClubs])
+    const [isLoading, setIsLoading] = useState<boolean>(false)
+    const lock = useRef<boolean>(false)
+    const [isObserverving, setIsObserverving] = useState<boolean>(true)
+    const [ref, inView, entry] = useInView({
+        skip: !isObserverving
+    })
+    
+    useEffect(() => {
+        if(!lock.current && inView === true){
+            lock.current = true
+            setIsLoading(true);
+
+            (async () => {
+                const response = await postGetClubs(clubs, searchQuery)
+
+                if(response)
+                    setClubs(clubs => [...clubs, ...response])
+
+                if (response === null || response.length < requestedClubCardPerFetch)
+                    setIsObserverving(false)
+
+                setIsLoading(false)
+                lock.current = false
+            })()
+        }
+    }, [inView])
+
+    return(
+        <>
+            { clubs.map((item: ClubCardData) => 
+                    <ClubCard key={item.clubId} {...item} />
+                )
+            }
+            { isLoading && 
+                <SkeletonGroupClubCard />
+            }
+            { (!isLoading && isObserverving) && 
+                <div className={style.observer} ref={ref} />
+            }
+        </>
+    )
+}

@@ -1,0 +1,28 @@
+.banner{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    width: 100%;
+    height: fit-content;
+    min-height: 48px;
+    padding: 10px 12px;
+    color: white;
+    font-weight: bold;
+    background-color: var(--warning);
+}
+
+.banner > img{
+    height: 16px;
+    width: 16px;
+    align-self: center;
+    justify-self: right;
+    cursor: pointer;
+}
+
+.banner > p{
+    word-break: break-word;
+    font-weight: 500;
+    font-size: 15px;
+    margin: 0px;
+    align-self: center;
+}

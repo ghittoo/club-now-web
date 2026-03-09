@@ -1,0 +1,32 @@
+.element{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px;
+    height: 60px;
+    padding: 0px 12px;
+    background-color: rgb(42 42 42 / 1);
+}
+
+.picture{
+    position: relative;
+    object-fit: cover;
+    width: 36px;
+    height: 36px;
+    overflow: hidden;
+    border-radius: 50px;
+}
+
+.picture > img{
+    object-fit: cover;
+}
+
+.text {
+    color: #FAFAFC;
+    font-size: 16px;
+    font-weight: bold;
+
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}

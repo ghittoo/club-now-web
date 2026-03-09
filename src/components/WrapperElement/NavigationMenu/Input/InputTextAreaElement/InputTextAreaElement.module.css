@@ -1,0 +1,32 @@
+.field{
+    resize: none;
+    overflow: auto;
+    outline: none;
+    box-shadow: none;
+
+    all: unset;
+
+    width: 100%;
+    height: 250px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit; /* Ho dovuto aggiungere questa riga perchè su brave (quindi immagino anche altri browser chromium) mi metteva monoscapce come font family di default anche se nel body ho specificato che voglio una font family custom */
+    padding: 8px 12px;
+    color: var(--primary-text);
+    background-color: rgb(42 42 42 / 1);
+}
+
+.field::placeholder{
+    color: var(--secondary-text);
+    font-weight: 300;
+}
+
+/* Nasconde la scrollbar in WebKit (Chrome, Safari, Brave, …) */
+.field::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.field.error{
+    color: var(--red);
+}

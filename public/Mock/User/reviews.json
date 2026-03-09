@@ -1,0 +1,74 @@
+[
+    {
+        "clubId": "aaa",
+        "image": "/Mock/Club/aaa/1.jpg",
+        "name": "Neon Vortex",
+        "date": "2026-03-01T21:45:00.000Z",
+        "rating": 5,
+        "review": "Incredible experience at Neon Vortex. The techno sets were perfectly curated and the immersive light show made the whole night feel like a different world. Definitely the best electronic club I have been to in Milan."
+    },
+    {
+        "clubId": "aab",
+        "image": "/Mock/Club/aab/1.jpg",
+        "name": "Blue Riviera",
+        "date": "2026-02-22T23:10:00.000Z",
+        "rating": 4,
+        "review": "Blue Riviera has a really upscale feel without being pretentious. The seaside atmosphere mixed with the DJ sets created a unique vibe. Drinks were a bit pricey but the quality matched the price."
+    },
+    {
+        "clubId": "aac",
+        "image": "/Mock/Club/aac/1.jpg",
+        "name": "Elipse",
+        "date": "2026-02-15T22:30:00.000Z",
+        "rating": 3,
+        "review": "Elipse is a solid spot for a casual night out. Nothing too fancy but the music was fun and the prices were very reasonable. Good option when you just want to dance without overthinking it."
+    },
+    {
+        "clubId": "aad",
+        "image": "/Mock/Club/aad/1.jpg",
+        "name": "Pool Rome",
+        "date": "2026-02-28T22:00:00.000Z",
+        "rating": 5,
+        "review": "Pool Rome surprised me with how well organized the table service was. The Latin music kept everyone dancing and the staff was super friendly. One of my favorite nights out in Trastevere."
+    },
+    {
+        "clubId": "aae",
+        "image": "/Mock/Club/aae/1.jpg",
+        "name": "Starlight Lounge",
+        "date": "2026-02-10T23:30:00.000Z",
+        "rating": 4,
+        "review": "Starlight Lounge had a great atmosphere and the crowd was really into the music. Loved the terrace area. Only downside was the wait at the bar during peak hours."
+    },
+    {
+        "clubId": "aaf",
+        "image": "/Mock/Club/aaf/1.jpg",
+        "name": "The Underground",
+        "date": "2026-01-25T22:45:00.000Z",
+        "rating": 4,
+        "review": "The Underground lives up to its name with a raw and authentic underground feel. Sound system was powerful and the DJs knew exactly how to read the room. Will be back for sure."
+    },
+    {
+        "clubId": "aag",
+        "image": "/Mock/Club/aag/1.jpg",
+        "name": "Oasis Club",
+        "date": "2026-02-08T21:15:00.000Z",
+        "rating": 3,
+        "review": "Oasis Club was decent overall. The venue looked nice and the music selection was alright but it felt a bit too crowded for the space. Service was quick though which made up for it."
+    },
+    {
+        "clubId": "aah",
+        "image": "/Mock/Club/aah/1.jpg",
+        "name": "Velvet Room",
+        "date": "2026-03-05T22:20:00.000Z",
+        "rating": 5,
+        "review": "Velvet Room is pure elegance. From the moment you walk in the attention to detail is obvious. The cocktails were crafted perfectly and the music was smooth without being boring. Perfect for a special occasion."
+    },
+    {
+        "clubId": "aai",
+        "image": "/Mock/Club/aai/1.jpg",
+        "name": "Sky High Bar",
+        "date": "2026-02-18T20:30:00.000Z",
+        "rating": 4,
+        "review": "Sky High Bar has an amazing rooftop view that makes any night feel special. The drinks menu was creative and the pop and hip-hop playlist kept the energy high. Great place to start the evening."
+    }
+]

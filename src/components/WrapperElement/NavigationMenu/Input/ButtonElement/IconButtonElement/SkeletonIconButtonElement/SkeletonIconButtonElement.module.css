@@ -1,0 +1,28 @@
+.element{
+    all: unset; /* Rimuove tutti gli stili di default dei browser sul bottone */
+
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 48px;
+    height: 48px;
+    color: white;
+    border-radius: var(--button-radius);
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+}
+
+/* skeleton animation */
+.skeleton{
+    animation: skeleton-loading 1s linear infinite alternate;
+}
+
+@keyframes skeleton-loading{
+    0% {
+        background-color: hsl(0, 0%, 10%);
+    }
+
+    100% {
+        background-color: hsl(0, 0%, 30%);
+    }
+}

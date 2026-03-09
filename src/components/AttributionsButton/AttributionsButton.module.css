@@ -1,0 +1,14 @@
+.button{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    height: 26px;
+    width: 26px;
+    background-color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.attribution > a{
+    text-decoration: underline;
+}

@@ -1,0 +1,14 @@
+/**
+ * Elemento utilizzato per "replicare" il body dato che si creano delle incnsistenze quando navigo tra le pagine se 
+ * provo a settare il backgound del body con body{...} o con :global(body). Ad esempio quando dalla homepage aprivo la 
+ * user page e poi tornavo indietro la homepage manteneva lo stesso colore di sfondo della user page senza ricaricare 
+ * quello home page. Quindi "replica" la dimensione del body. 
+ */
+.bodySizedDiv {
+    display: grid;
+    min-height: 100vh; /* fallback */
+    min-height: 100dvh;
+    height: 100%;
+    width: 100%;
+    background-color: var(--background-primary);
+}

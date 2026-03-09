@@ -1,0 +1,15 @@
+{
+    "contactUs": {
+        "page": {
+            "title": "Contact us"
+        },
+        "contact": {
+            "title": "Email",
+            "email": "support@club-now.com"
+        },
+        "more": {
+            "title": "When to reach out",
+            "content": "You can contact us for any issue you encounter with the site and its operation, especially if you encounter bugs during use this type of feedback is very valuable to us. In case you encounter such a problem, when contacting us, remember to provide as much information as possible (screenshots are really helpful ad well) so that we can immediately identify the source of the issue. We also urge users to contact us if they find that the information about the clubs provided on the site is incorrect, has changed, or is not accurate (e.g., wrong hours, wrong address, fictitious photos or information, prices different from those actually charged, etc). You can also contact us for any other problem not specified above we will answer as soon as possible."
+        }
+    }
+}

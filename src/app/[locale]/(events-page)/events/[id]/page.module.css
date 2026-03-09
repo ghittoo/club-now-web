@@ -1,0 +1,31 @@
+/* lista eventi preferiti */
+.event_list{
+    justify-self: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+/* paragrafo che segnala che non ci sono eventi per il club */
+.empty{
+    justify-self: center;
+    text-align: center;
+    width: 100%;
+    font-weight: 400;
+    font-size: 13px;
+    color: var(--secondary-text);
+}
+
+
+@media screen and (max-width: 960px){
+    .event_list{
+        grid-template-columns: 1fr;
+    }
+
+    .empty{
+        padding: 0px 12px;
+    }
+    
+}

@@ -1,0 +1,51 @@
+.element{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 12px;
+    cursor: pointer;
+}
+
+.element > p{
+    justify-self: left;
+    font-size: 16px;
+    color: var(--secondary-text);
+}
+
+.field{
+    outline: none;
+    box-shadow: none;
+    --webkit-appearance: none;
+    appearance: none;
+    border: none;
+
+    justify-self: right;
+    width: 90px;
+    height: 48px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit; /* browser come brave altrimenti impostano il font a monospace */
+    text-align: left;
+    color: var(--primary-text);
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+}
+
+.field::placeholder{
+    text-align: left;
+    font-weight: 300;
+    color: var(--secondary-text);
+}
+
+.field::-webkit-date-and-time-value{ /* mantiene la scritta della data sulla sinistra nei browser per ios */
+    text-align: left;
+}
+
+.field.error{
+    color: var(--red);
+}
+
+.field::-webkit-calendar-picker-indicator { /* nasconde il logo con il calendario per brave */
+    display: none;
+}

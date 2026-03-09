@@ -1,0 +1,45 @@
+.card{
+    display: grid;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.infos{
+    display: grid;
+    grid-template-rows: auto auto auto 1fr;
+    padding: 14px;
+    background-color: black;
+}
+
+.infos > h2{
+    font-size: 16px;
+    color: var(--primary-text);
+    margin: 0px;
+}
+
+.infos > p{
+    margin-top: 6px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    color: var(--secondary-text);
+}
+
+.title{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.infos > .buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+
+@media screen and (max-width: 960px){
+    .infos > p{
+        margin-top: 4px;
+    }
+}

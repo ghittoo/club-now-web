@@ -1,0 +1,97 @@
+/* ricerca avanzata */
+.overlay{
+    display: grid;
+    justify-self: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+
+    width: 100vw; /* fallback */
+    height: 100vh; /* fallback */
+
+    width: 100dvw;
+    height: 100dvh;
+
+    max-width: var(--max-width);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.searchPopup{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    align-self: self-start;
+    justify-self: center;
+    width: 400px;
+    height: auto;
+    padding: 24px;
+    margin-top: 40px;
+    border-radius: 20px;
+    overflow: auto; /* Fa comparire una scroll bar quando la finestra con il popup della ricerca viene ristretta troppo */
+    background-color: var(--background-secondary);
+}
+
+/* header del popup */
+.heading{
+    display: grid;
+    grid-template-columns: 1fr 8fr 1fr;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+.heading > img{
+    align-self: center;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.heading > h2{
+    align-self: center;
+    justify-self: center;
+    font-size: 20px;
+    color: var(--primary-text);
+    margin: 0px;
+}
+
+/* testo-bottone per mostrare altri filtri */
+.otherFilters{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 1px;
+    cursor: pointer;
+}
+
+.otherFilters > img{
+    justify-self: left;
+}
+
+
+@media screen and (max-width: 820px){
+    .heading{
+        margin-top: 0px;
+    }
+
+    .heading > img{
+        margin-left: 12px;
+    }
+
+    /* allargamento al massimo del popup della ricerca */
+    .searchPopup{
+        align-self: center;
+
+        width: 100vw; /* fallback */
+        height: 100vh; /* fallback */
+        min-height: 0; /* fallback */
+        max-height: 100vh; /* fallback */
+
+        width: 100dvw;
+        height: 100dvh;
+        min-height: 0;
+        max-height: 100dvh;
+        padding: 24px 12px;
+        margin-top: 0px;
+        border-radius: 0px;
+    }
+}

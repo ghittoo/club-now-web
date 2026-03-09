@@ -1,0 +1,74 @@
+:root {
+    --background-primary: black;
+    --background-secondary: #171717;
+
+    --primary-text: white;
+    --secondary-text: #AAAAAA;
+
+    --red: #ff3b30;
+    --blue: rgb(0, 145, 255);
+
+    --warning: rgb(255, 159, 10);
+
+    --max-width: 1300px;
+    /* Larghezza massima delle pagine */
+    --max-width-text-pages: 900px;
+    /* Larghezza massima delle pagine testuali */
+
+    /* Border radius dei bottoni */
+    --button-radius: 16px;
+    --button-radius2: 25px;
+
+
+    --star-empty-icon: url('/Assets/Icons/star-empty-white.svg');
+    --star-filled-icon: url('/Assets/Icons/star-filled-white.svg');
+    --checkmark: url('/Assets/Icons/checkmark-checkbox-black.svg');
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    width: 100%;
+}
+
+body {
+    display: grid;
+    background-color: var(--background-primary);
+
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body.overlay {
+    overflow: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Esplicito perchè altrimenti i browser lo ingorano */
+input,
+button,
+textarea,
+select {
+    box-sizing: border-box !important;
+}
+
+
+/* Nasconde scrollbar */
+* {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}

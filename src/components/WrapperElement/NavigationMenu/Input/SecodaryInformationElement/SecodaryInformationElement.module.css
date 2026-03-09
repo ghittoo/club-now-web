@@ -1,0 +1,17 @@
+.wrapper{
+    background-color: #2a2a2a;
+    padding: 12px 12px;
+}
+
+.wrapper > h2{
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--primary-text);
+    padding-bottom: 8px;
+}
+
+.wrapper > p{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--secondary-text);
+}

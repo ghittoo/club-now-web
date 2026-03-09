@@ -1,0 +1,16 @@
+.element{
+    padding: 20px;
+}
+
+.picture{
+    position: relative;
+    object-fit: cover;
+    overflow: hidden;
+    width: 300px;
+    height: 300px;
+}
+
+.picture > img{
+    object-fit: cover;
+    border-radius: 50%;
+}

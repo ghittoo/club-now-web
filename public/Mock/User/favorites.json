@@ -1,0 +1,18 @@
+[
+    {
+        "clubId": "aab",
+        "image": "/Mock/Club/aab/1.jpg",
+        "name": "Blue Riviera",
+        "city": "Monaco",
+        "country": "Principality of Monaco",
+        "rating": "4.9"
+    },
+    {
+        "clubId": "aag",
+        "image": "/Mock/Club/aag/1.jpg",
+        "name": "Oasis Club",
+        "city": "Florence",
+        "country": "Italy",
+        "rating": "4.7"
+    }
+]

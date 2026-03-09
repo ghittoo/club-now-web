@@ -1,0 +1,22 @@
+.button{
+    all: unset; /* Rimuove tutti gli stili di default dei browser sul bottone */
+
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 48px;
+    height: 48px;
+    color: white;
+    border-radius: var(--button-radius);
+    background-color: rgb(42 42 42 / 1);
+    cursor: pointer;
+}
+
+.button > img{
+    height: 16px;
+    width: 16px;
+}
+
+.button:disabled{
+    cursor: not-allowed;
+}

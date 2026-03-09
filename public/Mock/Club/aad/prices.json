@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aad/1.jpg",
+    "clubName": "Pool Rome",
+    "city": "Rome",
+    "country": "Italy",
+    "rating": 4.3,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 20,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Standard entry with one drink included. Access to the pool area and indoor dancefloor. Towels available at an extra charge."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 35,
+            "womenDiscountPrice": 25,
+            "minParticipants": 6,
+            "maxParticipants": 20,
+            "additionalInfo": "Poolside reserved table with one cocktail per person. Bottle service available. Sunbeds and umbrellas included for early arrivals. Perfect for summer nights in Trastevere."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 55,
+            "womenDiscountPrice": 40,
+            "minParticipants": 4,
+            "maxParticipants": 12,
+            "additionalInfo": "Private cabana with pool view and one premium cocktail per person. Dedicated waiter, exclusive seating area, and a complimentary fruit platter. The best spot to enjoy the Roman summer nightlife."
+        }
+    ]
+}

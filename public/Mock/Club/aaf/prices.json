@@ -1,0 +1,36 @@
+{
+    "image": "/Mock/Club/aaf/1.jpg",
+    "clubName": "The Underground",
+    "city": "Turin",
+    "country": "Italy",
+    "rating": 4.6,
+    "prices": [
+        {
+            "accessType": "Regular entry",
+            "currencySymbol": "€",
+            "pricePerPerson": 20,
+            "womenDiscountPrice": 15,
+            "minParticipants": 1,
+            "maxParticipants": 10,
+            "additionalInfo": "Entry with one craft beer or house cocktail included. Access to the underground vault rooms and main stage. Industrial dress code welcome."
+        },
+        {
+            "accessType": "Table",
+            "currencySymbol": "€",
+            "pricePerPerson": 40,
+            "womenDiscountPrice": 30,
+            "minParticipants": 5,
+            "maxParticipants": 16,
+            "additionalInfo": "Reserved table in the brick-walled lounge with one drink per person. Bottle service with craft spirits selection. Located in the quieter zone for those who want to enjoy the music and still have conversation."
+        },
+        {
+            "accessType": "Privè",
+            "currencySymbol": "€",
+            "pricePerPerson": 60,
+            "womenDiscountPrice": 45,
+            "minParticipants": 4,
+            "maxParticipants": 10,
+            "additionalInfo": "Hidden VIP vault room accessible through a secret entrance. One premium drink per person, dedicated waiter, and a customizable LED light setup. The most exclusive underground experience in Turin."
+        }
+    ]
+}

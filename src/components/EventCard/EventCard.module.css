@@ -1,0 +1,36 @@
+.card{
+    display: grid;
+    grid-template-rows: auto 1fr;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.infos{
+    height: fit-content;
+    padding: 14px;
+    background-color: black;
+}
+
+.infos > h2{
+    font-size: 16px;
+    color: var(--primary-text);
+    margin: 0px;
+}
+
+.infos > p{
+    margin-top: 6px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    color: var(--secondary-text);
+}
+
+.title,
+.description{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.infos > :last-child{
+    margin-top: 20px;
+}
